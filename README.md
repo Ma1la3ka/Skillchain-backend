@@ -5,15 +5,18 @@ Skillchain helps artisans in Africa gain visibility for their skills and connect
 with clients looking for trusted workers. This is the backend API powering that platform.(MVP)
 
 ## Features
-- [e.g. Artisan profiles & skill verification]
-- [e.g. Client-artisan matching/search]
-- [e.g. Escrow-based payments — funds auto-release after 24h if the client doesn't respond]
-- [e.g. Ratings/reviews for completed jobs]
+- Artisan profiles, job posting, direct hire and multi-worker gigs
+- Location-based artisan recommendations and price bargaining
+- Escrow payments and bank withdrawals via Squad
+- Auto-release of escrow when a client doesn't review verified work in time
+- Fix requests and disputes
+- Token authentication and rate limiting
 
 ## Tech Stack
 - Python, Flask
-- [Your DB — Postgres/MySQL/SQLite? see database.py]
-- APScheduler (or similar) for background jobs
+- MySQL
+- APScheduler for background jobs
+- Squad (payments), Cloudinary (media)
 
 ## Project Structure
 ├── main.py              # App factory, CORS, blueprint registration
